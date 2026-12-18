@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="en"><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Balloon Hangman</title>
+<link rel="manifest" href="app.webmanifest"><link rel="apple-touch-icon" href="icon.png">
+<link rel="stylesheet" href="style.css">
+<header><button id="menu">☰ New game</button><b id="score"></b><button id="sound" aria-label="Toggle sound">🔊</button></header>
+<main>
+<h1>HANG<span>MAN</span></h1>
+<div id="sky"><div id="strings"></div><img src="icon.svg" alt="Purple balloon monster"></div>
+<section>
+<div class="row"><strong id="topic"></strong><button id="help">💡 Hint</button></div>
+<div aria-live="polite"><div id="word"></div><div id="message"></div></div>
+<div id="keys"></div><button id="again" hidden>Play again</button>
+</section></main>
+<dialog id="settings">
+<button id="close" aria-label="Close">×</button><h2>New game</h2>
+<form id="setup">
+<label>Players<select id="mode"><option>Solo</option><option>Pass and play</option></select></label>
+<div id="solo"><label>Category<select id="category"><option>Surprise me</option></select></label>
+<label>Word length<select id="level"><option>Any length</option><option>Easy · 3–4</option><option>Medium · 5–6</option><option>Hard · 7–9</option></select></label></div>
+<div id="pair" hidden><label>Secret word (3–9 letters)<input id="secret" type="password" autocomplete="off" pattern="[A-Za-z]{3,9}" maxlength="9"></label>
+<label>Optional hint<input id="clue" maxlength="50" autocomplete="off"></label></div>
+<button class="go">Start game</button></form></dialog>
+<dialog id="pass"><h2>Pass the phone!</h2><button class="go" id="ready">I'm ready</button></dialog>
+<script src="game.js"></script></html>
